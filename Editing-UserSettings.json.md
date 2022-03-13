@@ -2,10 +2,8 @@ A typical UserSettings.json file looks like this
 
 ```json
 {
-  "AppPath": "C:\\Users\\USERNAME\\AppData\\Roaming\\Hurl\\UserSettings.json",
   "Browsers": [
     {
-      "SourceType": 0,
       "Name": "Brave",
       "ExePath": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
       "LaunchArgs": null,
@@ -13,24 +11,26 @@ A typical UserSettings.json file looks like this
       "AlternateLaunches": null
     },
     {
-      "SourceType": 0,
       "Name": "Google Chrome Dev",
       "ExePath": "C:\\Program Files\\Google\\Chrome Dev\\Application\\chrome.exe",
       "LaunchArgs": null,
       "Hidden": false,
       "AlternateLaunches": [
-  	{
-    	  "ItemName": "Profile 1",
-    	  "LaunchExe": null,
-    	  "LaunchArgs": "--profile-directory='Default'",
-          "IsPath": false
-  	}
+        {
+          "ItemName": "Profile 1",
+          "LaunchArgs": "--profile-directory='Default'"
+        },
+        {
+          "ItemName": "Incognito",
+          "LaunchArgs": "-incognito"
+        }
       ]
     },
     {},
     {}
   ],
-  "LastUpdated": "22-Feb-22 2:22:22 AM"
+  "LastUpdated": "22-Feb-22 2:22:22 AM",
+  "Version": "0.5.0"
 }
 ```
 
@@ -43,22 +43,33 @@ A typical UserSettings.json file looks like this
 - `AlternateLaunches` - This is an array .... see below
 
 ### AlternateLaunches
-This is a way to launch browsers when you have multiple other launch methods or launch targets... like incognito, browser profiles...
+This is a way to launch the browser when you have multiple launch methods or launch targets... like incognito, browser profiles...
 
-The snippet taken from above will let you launch a context menu when right-clicking on the browser
+Suppose you have multiple chrome profiles like this
+
+![image](https://user-images.githubusercontent.com/50218121/158058450-21eda36a-9794-4f34-97c7-ae5c5f105412.png)
+
+Then you might wanna use this feature, instead of totally adding a new browser entity for each profile in settings file. The following snippet demonstrates this feature. Adding the `AlternateLaunches` field to browser entity will you simply right-click on the browser icon in the selection window and choose the req. option.
+
 ```json
 "AlternateLaunches": [
   {
-    "ItemName": "Profile 1",
-    "LaunchExe": null,
-    "LaunchArgs": "--profile-directory='Default'",
-    "IsPath": false
-  }
+    "ItemName": "Main Profile",
+    "LaunchArgs": "--profile-directory='Default'"
+  },
+  {
+    "ItemName": "Profile 2",
+    "LaunchArgs": "--profile-directory='Profile 1'"
+  },
+  {
+    "ItemName": "Incognito",
+    "LaunchArgs": "-incognito",
+  },
 ]
 ```
-![image](https://user-images.githubusercontent.com/50218121/157882010-45f79544-c31e-4a99-8bf1-1f11d2cc7090.png)
+Right-Clicking on the browser that has `AlternateLauches` brings up the context menu with options specified as in the settings file. On selecting the the URL will also automatically included while launching the browser.
+
+![image](https://user-images.githubusercontent.com/50218121/158058577-29bdf2ba-59bb-4076-9bb6-c852072af88d.png)
 
 - `ItemName` - The name that shows up in the context menu for this launch
-- `LaunchExe` - Ignore (FUNCTIONALITY NOT IMPLEMENTED, keep it `null`)
 - `LaunchArgs` - Launch args. You can keep launch the browser in incognito, other browser profiles...
-- `IsPath`- (FUNCTIONALITY NOT IMPLEMENTED, keep it `false`)

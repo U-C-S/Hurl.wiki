@@ -18,7 +18,7 @@ When Hurl is lauched for the first time, it automatically detects the installed 
       "AlternateLaunches": [
         {
           "ItemName": "Profile 1",
-          "LaunchArgs": "--profile-directory='Default'"
+          "LaunchArgs": "--profile-directory=\"Default\""
         },
         {
           "ItemName": "Incognito",
@@ -55,11 +55,11 @@ Then you might wanna use this feature, instead of totally adding a new browser e
 "AlternateLaunches": [
   {
     "ItemName": "Main Profile",
-    "LaunchArgs": "--profile-directory='Default'"
+    "LaunchArgs": "--profile-directory=\"Default\""
   },
   {
     "ItemName": "Profile 2",
-    "LaunchArgs": "--profile-directory='Profile 1'"
+    "LaunchArgs": "--profile-directory=\"Profile 1\""
   },
   {
     "ItemName": "Incognito",

@@ -2,19 +2,17 @@ When Hurl is lauched for the first time, it automatically detects the installed 
 
 ```json
 {
+  "LastUpdated": "22-Feb-22 2:22:22 AM",
+  "Version": "0.6.2",
   "Browsers": [
     {
       "Name": "Brave",
       "ExePath": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
-      "LaunchArgs": null,
       "Hidden": false,
-      "AlternateLaunches": null
     },
     {
       "Name": "Google Chrome Dev",
       "ExePath": "C:\\Program Files\\Google\\Chrome Dev\\Application\\chrome.exe",
-      "LaunchArgs": null,
-      "Hidden": false,
       "AlternateLaunches": [
         {
           "ItemName": "Profile 1",
@@ -26,11 +24,7 @@ When Hurl is lauched for the first time, it automatically detects the installed 
         }
       ]
     },
-    {},
-    {}
-  ],
-  "LastUpdated": "22-Feb-22 2:22:22 AM",
-  "Version": "0.5.0"
+  ]
 }
 ```
 
@@ -38,8 +32,9 @@ When Hurl is lauched for the first time, it automatically detects the installed 
 - `SourceType` - how the browser is added into Hurl (0 for from registry, 1 for User added) (just give 1 (number, not string) if you don't understand)
 - `Name` - you know
 - `ExePath` - The path of browser main exe file
-- `LaunchArgs`
-- `Hidden` - set `true` to hide it in the selection screen
+- `CustomIconPath` - Use absolute path of the image. Also, Supports URLs.
+- `LaunchArgs` - Add the default exe launch arguments here. use param `%URL%` injecting the Url at runtime here.
+- `Hidden` - set it to `true` to hide the current icon in the selection screen
 - `AlternateLaunches` - This is an array .... see below
 
 ### AlternateLaunches
@@ -63,8 +58,8 @@ Then you might wanna use this feature, instead of totally adding a new browser e
   },
   {
     "ItemName": "Incognito",
-    "LaunchArgs": "-incognito",
-  },
+    "LaunchArgs": "-incognito"
+  }
 ]
 ```
 Right-Clicking on the browser that has `AlternateLauches` brings up the context menu with options specified as in the settings file. On selecting the the URL will also automatically included while launching the browser.

@@ -8,7 +8,7 @@ When Hurl is lauched for the first time, it automatically detects the installed 
     {
       "Name": "Brave",
       "ExePath": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
-      "Hidden": false,
+      "Hidden": false
     },
     {
       "Name": "Google Chrome Dev",
@@ -23,7 +23,7 @@ When Hurl is lauched for the first time, it automatically detects the installed 
           "LaunchArgs": "-incognito"
         }
       ]
-    },
+    }
   ]
 }
 ```

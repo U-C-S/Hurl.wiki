@@ -62,9 +62,10 @@ Then you might wanna use this feature, instead of totally adding a new browser e
   }
 ]
 ```
+
 Right-Clicking on the browser that has `AlternateLauches` brings up the context menu with options specified as in the settings file. On selecting the the URL will also automatically included while launching the browser.
 
-![image](https://user-images.githubusercontent.com/50218121/158058577-29bdf2ba-59bb-4076-9bb6-c852072af88d.png)
+![image](https://user-images.githubusercontent.com/50218121/172186598-9414b860-ecaf-4bb4-bc69-a49c6cfedfdb.png)
 
 - `ItemName` - The name that shows up in the context menu for this launch
 - `LaunchArgs` - Launch args. You can keep launch the browser in incognito, other browser profiles...

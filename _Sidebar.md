@@ -1,0 +1,1 @@
+[Download Hurl](https://github.com/U-C-S/Hurl/releases/latest)

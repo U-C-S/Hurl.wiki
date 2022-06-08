@@ -29,13 +29,12 @@ When Hurl is lauched for the first time, it automatically detects the installed 
 ```
 
 ## Browsers Field
-- `SourceType` - how the browser is added into Hurl (0 for from registry, 1 for User added) (just give 1 (number, not string) if you don't understand)
-- `Name` - you know
-- `ExePath` - The path of browser main exe file
-- `CustomIconPath` - Use absolute path of the image. Also, Supports URLs.
-- `LaunchArgs` - Add the default exe launch arguments here. use param `%URL%` injecting the Url at runtime here.
-- `Hidden` - set it to `true` to hide the current icon in the selection screen
-- `AlternateLaunches` - This is an array .... see below
+- `Name` - you know (Req.)
+- `ExePath` - The path of browser main exe file (Req.)
+- `CustomIconPath` - Use absolute path of the image. Also, Supports URLs (OPTIONAL)
+- `LaunchArgs` - Add the default exe launch arguments here. use param `%URL%` injecting the Url at runtime here (OPTIONAL)
+- `Hidden` - set it to `true` to hide the current icon in the selection screen (OPTIONAL)
+- `AlternateLaunches` - This is an array .... see below (OPTIONAL)
 
 ### AlternateLaunches
 This is a way to launch the browser when you have multiple launch methods or launch targets... like incognito, browser profiles...

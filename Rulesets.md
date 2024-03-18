@@ -36,3 +36,4 @@ Sample Json file for more advanced editing....
 - `Regex`: rule should start with `r$` to activate Regex mode. Use https://regex101.com with (.NET/C# flavor) to test ur rules.
 - `Glob`: rule should start with `g$` for hurl to detect glob mode. continue writing ur actual rule after that. Use https://www.digitalocean.com/community/tools/glob to test ur rules
 - `String`: This does simple text matching. triggers if ur URL matches exactly with this plain text rule. no prefixes
+- `Domain`: Simply the domain part of a URL, ex: For the URL `https://github.com/u-c-s/hurl`, `github.com` is the domain. 

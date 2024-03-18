@@ -1,0 +1,1 @@
+Now at https://github.com/U-C-S/Hurl/wiki/Rulesets

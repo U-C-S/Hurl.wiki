@@ -34,14 +34,15 @@ Sample Json file for more advanced editing....
       "ExePath": "C:\\Program Files\\Google\\Chrome Dev\\Application\\chrome.exe"
     }
   ],
-  "AutoRoutingRules": [
+  "Rulesets": [
     {
+      "Name": "Googly",
       "Rules": ["g$*.google.com*"],
       "BrowserName": "Google Chrome Dev"
     },
     {
       "Rules": ["https://github.com/u-c-s", "r$.*open\\.spotify\\.com.*"],
-      "BrowserName": "Firefox Nightly"
+      "BrowserName": "Firefox Nightly",
     }
   ]
 }

@@ -14,6 +14,16 @@ Each Ruleset is a collection of rules. You can have as many rules as you want in
 ## From UI
 Adding new rule can be done from UI by clicking `+ Rules` button in the Hurl main window.
 
+- Use `Create` option to create a new Ruleset
+  - Choose the Browser and the available Alternate Launches
+  - Add any number of Rules with any rule type.
+  - Save!
+- Use `Test` to the newly added rules
+  - Enter the URL you want to test the rules with.
+  - `Test against Existing Rules` will test URL with above added rules.
+  - `Test with Rule` option can test against the specific rule you entered here.
+- Note that, you can rearrange Rulesets ordering from the UI, but not the rules in the ruleset itself.
+
 ## From UserSettings.json
 You can add new rules into `AutoRoutingRules` property, which itself is a list of Rules Objects. Each rule object should contain 2 properties 
   - `Rules` : it can be a single rule or multiple rules. (rules are prioritiesed, so first rule that matches will trigger the opening of browser)

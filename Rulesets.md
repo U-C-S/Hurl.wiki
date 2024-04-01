@@ -11,6 +11,8 @@ Each Ruleset is a collection of rules. You can have as many rules as you want in
 - `Regex`: Uses Regular Expressions to do text matching. Rule should start with `r$` to activate. Use https://regex101.com with (.NET/C# flavor) to test your rules.
 - `Glob`: Uses Glob Pattern matching. Rule should start with `g$`. Use https://www.digitalocean.com/community/tools/glob to test your rules
 
+> Note that URLs typically have `https://` prefix which also need to be taken care by the rules you have written. 
+
 ## From UI
 Adding new rule can be done from UI by clicking `+ Rules` button in the Hurl main window.
 

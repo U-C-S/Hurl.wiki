@@ -9,7 +9,7 @@ Each Ruleset is a collection of rules. You can have as many rules as you want in
 - `String`: This does simple text matching. Triggers if your URL matches exactly with this plain rule.
 - `Domain`: Simply the domain part of a URL, ex: For the URL `https://github.com/u-c-s/hurl`, `github.com` is the domain. Probably the most useful rule type.
 - `Regex`: Uses Regular Expressions to do text matching. Rule should start with `r$` to activate. Use https://regex101.com with (.NET/C# flavor) to test your rules.
-- `Glob`: Uses Glob Pattern matching. Rule should start with `g$`. Use https://www.digitalocean.com/community/tools/glob to test your rules
+- `Glob`: (Prefer using `Domain` rule over this, possibly could get breaking changes or removed completely in future versions) Uses Glob Pattern matching. Rule should start with `g$`. Use https://www.digitalocean.com/community/tools/glob to test your rules
 
 > Note that URLs typically have `https://` prefix which also need to be taken care by the rules you have written. 
 
@@ -18,7 +18,7 @@ Adding new rule can be done from UI by clicking `+ Rules` button in the Hurl mai
 
 - Use `Create` option to create a new Ruleset
   - Choose the Browser and the available Alternate Launches
-  - Add any number of Rules with any rule type.
+  - Add any number of Rules with any rule type by selecting a rule type and entering the rule for each.
   - Save!
 - Use `Test` to the newly added rules
   - Enter the URL you want to test the rules with.

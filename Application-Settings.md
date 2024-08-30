@@ -16,3 +16,4 @@ The following snippet does this shows the default options
   - win11 build 22000 only mica
   - win10 is defaulted to `none` irrespective of option
 - `WindowSize` is to set the size of Hurl BrowserSelect window. You dont need to set this, Just resize the window accordingly, It get filled automatically.
+- `RuleMatching` defaulted to false, on enabling, it supports the features from [Rulesets](https://github.com/U-C-S/Hurl/wiki/Rulesets)

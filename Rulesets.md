@@ -66,5 +66,5 @@ Note that when adding Rules to UserSettings.json directly, follow the below patt
 | --- | --- | --- | 
 | String | `s$__your_rule__` or `__your_rule__` | https://github.com/U-C-S |
 | Domain | `d$__your_rule__` | d$github.com |
-| Regex  | `r$__your_rule__` | - |
-| Glob   | `g$__your_rule__` | - |
+| Regex  | `r$__your_rule__` | r$.*open\\.spotify\\.com.* |
+| Glob   | `g$__your_rule__` | g$*.google.com* |

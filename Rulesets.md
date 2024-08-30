@@ -62,9 +62,9 @@ Sample Json file for more advanced editing....
 
 Note that when adding Rules to UserSettings.json directly, follow the below pattern.
 
-| Rule Type | Format |
-| --- | --- |
-| String | `s$__your_rule__` or `__your_rule__` |
-| Domain | `d$__your_rule__` |
-| Regex  | `r$__your_rule__` |
-| Glob   | `g$__your_rule__` |
+| Rule Type | Format | Example |
+| --- | --- | --- | 
+| String | `s$__your_rule__` or `__your_rule__` | https://github.com/U-C-S |
+| Domain | `d$__your_rule__` | d$github.com |
+| Regex  | `r$__your_rule__` | - |
+| Glob   | `g$__your_rule__` | - |
